@@ -1,0 +1,7 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+upload_log.txt
+last_run.json
+run_output/
