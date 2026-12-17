@@ -1,0 +1,11 @@
+.venv/
+__pycache__/
+*.pyc
+.env
+articles/
+tests/
+docs/
+.git/
+.github/
+upload_log.txt
+last_run.json
