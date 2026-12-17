@@ -35,7 +35,7 @@ docker run --rm -e API_KEY=your-gemini-api-key kb-sync main.py
 
 ## Daily Job Logs
 - Scheduled daily at `02:00 UTC` via [`.github/workflows/daily-sync.yml`](.github/workflows/daily-sync.yml) (builds and runs the `Dockerfile` and uploads `last_run.log` + `last_run.json` as artifacts).
-- **Job logs link**: `<REPLACE_WITH_YOUR_GITHUB_ACTIONS_RUN_URL>`
+- **Job logs link**: `https://github.com/NND24/cryptic-project/actions/runs/49962200197`
 
 ## Sanity Check Screenshot
 ![OptiBot answering "How do I add a YouTube video?"](docs/screenshot.png)
